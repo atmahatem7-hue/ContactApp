@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Hatem Software - تصميم وبرمجة صفحات الويب والتطبيقات والأنظمة المخصصة">
+  <title>Hatem Software | حلول برمجية</title>
+  <link rel="icon" href="logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- شريط الترحيب: يظهر بعد تسجيل الدخول -->
+  <div id="welcome-bar" hidden>
+    نورتنا يا <strong class="js-name"></strong> 👋 يسعدنا وجودك معنا
+  </div>
+
+  <!-- الرأس والقائمة -->
+  <header>
+    <a class="brand" href="#home" aria-label="Hatem Software">
+      <img src="logo.svg" alt="" width="42" height="42">
+      <span class="brand-name" dir="ltr"><b>Hatem</b> Software</span>
+    </a>
+    <nav>
+      <ul>
+        <li><a href="#home">الرئيسية</a></li>
+        <li><a href="#services">خدماتنا</a></li>
+        <li><a href="#about">من نحن</a></li>
+        <li><a href="#account">حسابي</a></li>
+        <li><a href="#contact">تواصل معنا</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- الترحيب -->
+    <section id="home">
+      <span class="blob blob-1" aria-hidden="true"></span>
+      <span class="blob blob-2" aria-hidden="true"></span>
+
+      <div class="hero-inner">
+        <div class="hero-text">
+          <span class="badge">مواقع • تطبيقات • أنظمة</span>
+          <h2>نحوّل أفكارك إلى برمجيات حقيقية</h2>
+          <p>نصمم ونبرمج صفحات الويب والتطبيقات والأنظمة المخصصة لتنمية أعمالك، بجودة عالية والتزام بالمواعيد.</p>
+          <div class="actions">
+            <a href="#services" class="btn">اطلب خدمتك</a>
+            <a href="#account" class="btn btn-outline">إنشاء حساب</a>
+          </div>
+        </div>
+
+        <!-- لوحة كود للزينة فقط -->
+        <div class="code-card" dir="ltr" aria-hidden="true">
+          <div class="dots"><i></i><i></i><i></i></div>
+          <pre><span class="c">// Hatem Software</span>
+<span class="k">const</span> idea = <span class="s">"your vision"</span>;
+
+<span class="k">await</span> hatem.<span class="f">build</span>(idea);
+
+<span class="c">// ✔ delivered on time</span></pre>
+        </div>
+      </div>
+    </section>
+
+    <!-- الخدمات: كل بطاقة زر يفتح نافذة الطلب -->
+    <section id="services">
+      <h2 class="section-title">خدماتنا</h2>
+      <p class="section-sub">اضغط على الخدمة التي تحتاجها، واترك رقم هاتفك وسنتواصل معك.</p>
+
+      <article class="service-card">
+        <span class="icon" aria-hidden="true">🌐</span>
+        <h3>تصميم وبرمجة صفحات الويب</h3>
+        <p>مواقع سريعة وجذابة وتعمل على كل الأجهزة، من المواقع التعريفية إلى المنصات الكبيرة.</p>
+        <button type="button" class="service-btn" data-service="web" data-label="تصميم وبرمجة صفحات الويب">اطلب هذه الخدمة ←</button>
+      </article>
+
+      <article class="service-card">
+        <span class="icon" aria-hidden="true">📱</span>
+        <h3>تطبيقات الجوال</h3>
+        <p>تطبيقات لأجهزة أندرويد وآيفون بتجربة استخدام سلسة وأداء عالٍ.</p>
+        <button type="button" class="service-btn" data-service="mobile" data-label="تطبيقات الجوال">اطلب هذه الخدمة ←</button>
+      </article>
+
+      <article class="service-card">
+        <span class="icon" aria-hidden="true">🧩</span>
+        <h3>برمجيات وأنظمة مخصصة</h3>
+        <p>أنظمة مصممة خصيصاً لسير عمل شركتك، من إدارة العملاء إلى المخازن والحسابات.</p>
+        <button type="button" class="service-btn" data-service="custom" data-label="برمجيات وأنظمة مخصصة">اطلب هذه الخدمة ←</button>
+      </article>
+
+      <article class="service-card">
+        <span class="icon" aria-hidden="true">🛒</span>
+        <h3>المتاجر الإلكترونية</h3>
+        <p>متاجر متكاملة مع سلة مشتريات وبوابات دفع وإدارة للمنتجات والطلبات.</p>
+        <button type="button" class="service-btn" data-service="store" data-label="المتاجر الإلكترونية">اطلب هذه الخدمة ←</button>
+      </article>
+
+      <article class="service-card">
+        <span class="icon" aria-hidden="true">📊</span>
+        <h3>لوحات التحكم والتقارير</h3>
+        <p>لوحات تعرض بياناتك بشكل واضح لتتخذ قراراتك بسرعة وثقة.</p>
+        <button type="button" class="service-btn" data-service="dashboard" data-label="لوحات التحكم والتقارير">اطلب هذه الخدمة ←</button>
+      </article>
+
+      <article class="service-card">
+        <span class="icon" aria-hidden="true">🛠️</span>
+        <h3>الصيانة والدعم الفني</h3>
+        <p>متابعة وتحديث وإصلاح مستمر لمشاريعك بعد إطلاقها.</p>
+        <button type="button" class="service-btn" data-service="support" data-label="الصيانة والدعم الفني">اطلب هذه الخدمة ←</button>
+      </article>
+    </section>
+
+    <!-- كيف نعمل -->
+    <section id="how">
+      <h2 class="section-title">كيف نعمل؟</h2>
+      <ol class="steps">
+        <li>
+          <span class="num">1</span>
+          <h3>اطلب الخدمة</h3>
+          <p>اختر الخدمة واترك رقم هاتفك.</p>
+        </li>
+        <li>
+          <span class="num">2</span>
+          <h3>نتواصل معك</h3>
+          <p>نناقش فكرتك ومتطلباتك بوضوح.</p>
+        </li>
+        <li>
+          <span class="num">3</span>
+          <h3>نصمم وننفّذ</h3>
+          <p>نبني مشروعك ونطلعك على التقدم.</p>
+        </li>
+        <li>
+          <span class="num">4</span>
+          <h3>نسلّم ونتابع</h3>
+          <p>نسلّم المشروع ونبقى معك للدعم.</p>
+        </li>
+      </ol>
+    </section>
+
+    <!-- من نحن -->
+    <section id="about">
+      <h2 class="section-title">من نحن</h2>
+      <p>Hatem Software شركة برمجة تحوّل متطلباتك إلى منتجات رقمية موثوقة. نهتم بالجودة والالتزام بالمواعيد والتواصل الواضح في كل مرحلة من المشروع.</p>
+      <ul class="values">
+        <li>✔ جودة في التنفيذ</li>
+        <li>✔ التزام بالمواعيد</li>
+        <li>✔ تواصل واضح</li>
+        <li>✔ دعم بعد التسليم</li>
+      </ul>
+    </section>
+
+    <!-- الحساب: إنشاء حساب وتسجيل دخول -->
+    <section id="account">
+      <h2 class="section-title">حسابي</h2>
+
+      <!-- يظهر عندما لا يكون المستخدم مسجلاً -->
+      <div id="auth-box">
+        <div class="tabs" role="tablist">
+          <button type="button" class="tab active" data-tab="login" role="tab">تسجيل الدخول</button>
+          <button type="button" class="tab" data-tab="register" role="tab">إنشاء حساب</button>
+        </div>
+
+        <form id="login-form" autocomplete="on">
+          <label for="login-email">البريد الإلكتروني</label>
+          <input type="email" id="login-email" name="email" autocomplete="email" required>
+
+          <label for="login-password">كلمة المرور</label>
+          <input type="password" id="login-password" name="password" autocomplete="current-password" required>
+
+          <button type="submit">دخول</button>
+          <p role="status"></p>
+        </form>
+
+        <form id="register-form" autocomplete="on" hidden>
+          <label for="register-name">الاسم</label>
+          <input type="text" id="register-name" name="name" autocomplete="name" minlength="2" maxlength="60" required>
+
+          <label for="register-email">البريد الإلكتروني</label>
+          <input type="email" id="register-email" name="email" autocomplete="email" required>
+
+          <label for="register-password">كلمة المرور (8 أحرف على الأقل)</label>
+          <input type="password" id="register-password" name="password" autocomplete="new-password" minlength="8" required>
+
+          <label for="register-confirm">تأكيد كلمة المرور</label>
+          <input type="password" id="register-confirm" name="confirm" autocomplete="new-password" minlength="8" required>
+
+          <button type="submit">إنشاء الحساب</button>
+          <p role="status"></p>
+        </form>
+      </div>
+
+      <!-- يظهر بعد تسجيل الدخول -->
+      <div id="user-box" class="user-box" hidden>
+        <div>
+          <p class="greeting">نورتنا يا <strong class="js-name"></strong> 👋</p>
+          <p class="small js-email"></p>
+        </div>
+        <button type="button" id="logout-btn" class="btn btn-outline">تسجيل الخروج</button>
+      </div>
+    </section>
+
+    <!-- التواصل -->
+    <section id="contact">
+      <h2 class="section-title">تواصل معنا</h2>
+      <form id="contact-form">
+        <label for="name">الاسم</label>
+        <input type="text" id="name" name="name" maxlength="80" required>
+
+        <label for="email">البريد الإلكتروني</label>
+        <input type="email" id="email" name="email" required>
+
+        <label for="message">رسالتك</label>
+        <textarea id="message" name="message" rows="5" maxlength="2000" required></textarea>
+
+        <button type="submit">إرسال</button>
+        <p role="status"></p>
+      </form>
+    </section>
+
+  </main>
+
+  <!-- التذييل مع التوقيع -->
+  <footer>
+    <div class="footer-brand">
+      <img src="logo.svg" alt="" width="36" height="36">
+      <span dir="ltr">Hatem Software</span>
+    </div>
+    <p class="copy">&copy; 2026 Hatem Software. جميع الحقوق محفوظة.</p>
+    <p class="signed">تصميم وبرمجة <span class="signature" dir="ltr">Hatem</span></p>
+  </footer>
+
+  <!-- نافذة طلب الخدمة -->
+  <dialog id="order-dialog" aria-labelledby="order-title">
+    <div class="dialog-head">
+      <h3 id="order-title">طلب خدمة</h3>
+      <p class="dialog-service">الخدمة: <strong id="order-service-name"></strong></p>
+    </div>
+
+    <form id="order-form">
+      <label for="order-name">الاسم</label>
+      <input type="text" id="order-name" name="name" autocomplete="name" maxlength="80" required>
+
+      <label for="order-phone">رقم الهاتف للتواصل</label>
+      <input type="tel" id="order-phone" name="phone" dir="ltr" inputmode="tel" autocomplete="tel" placeholder="+20 100 000 0000" maxlength="20" required>
+
+      <label for="order-notes">ملاحظات (اختياري)</label>
+      <textarea id="order-notes" name="notes" rows="3" maxlength="1000"></textarea>
+
+      <div class="dialog-actions">
+        <button type="submit" id="order-submit">إرسال الطلب</button>
+        <button type="button" class="btn btn-outline" id="order-cancel">إلغاء</button>
+      </div>
+      <p role="status"></p>
+    </form>
+  </dialog>
+
+  <script src="script.js"></script>
+</body>
+</html>
